@@ -14,3 +14,4 @@ Dieses Repository ist ein einfaches **Hello World**-Projekt zum Lernen von Markd
 Das Ziel dieses Projekts ist es, ein erstes Repository sauber anzulegen und den Umgang mit GitHub zu lernen.
 ## Autor
 Erstellt von mir als Übungsprojekt.
+Änderung auf lokaler Kopie
